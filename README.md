@@ -1,30 +1,41 @@
-# Moodinger â an Instagram-style UI
+# Moodinger
 
-A **Flutter** project that recreates an Instagram-like mobile UI ("Moodinger") â from the splash screen to a full feed â using the Gilroy and Shabnam fonts.
+An Instagram-style mobile UI concept built with Flutter. Moodinger recreates the look and flow of a photo-sharing app as a **static UI showcase**: sample images, sample captions and custom styling, with no backend.
 
-## Key Features
+> The GitHub repository is named `Test`, while the Flutter package inside is named `instagram`. The app title shown in the README and assets is Moodinger.
 
-- ð Splash screen
-- ð Login screen with a gradient design
-- ð° **Home feed**: stories row + posts
-- â¤ï¸ **Activity** (notifications) screen
-- â **Add-content** screen
-- ð **Search** screen
-- ð¤ **User profile** screen with a posts grid
-- ð **Account switching**
-- ð¤ **Share bottom sheet**
-- ð¨ Custom icon set and a pink-accent design system
+## Screens
+
+| Screen | What it shows |
+|---|---|
+| Main shell | White rounded bottom navigation bar switching between Home, Search, Add content, Activity and Profile through an `IndexedStack` |
+| Home feed | Stories row with dotted borders and circular avatars, followed by a posts list with images, captions and like counts |
+| Search | A search field with a scan icon and a staggered grid of sample images (`item0.png` to `item9.png`); no live filtering |
+| Add content | Static creation screen with gallery thumbnails and sharing options |
+| Activity | Notification list with sample follow and like entries; action buttons are unwired |
+| Profile | Dark profile header (`#1C1F2E`), follower stats, tab bar and a staggered posts grid |
+| Share bottom sheet | Bottom sheet with sample accounts, opened from the share icon on feed posts |
+| Splash and Login | A static splash screen and a gradient login form; neither is part of the default navigation flow |
+| Switch account | Account list with sample profiles and a Confirm button that has no action yet |
+
+## Status and Notes
+
+- **Static showcase only:** there is no API, authentication, database or saved state. Images, names, captions and counts are hardcoded sample content from the repository assets.
+- The app starts directly at `MainScreen`; `SplashScreen` and `LoginScreen` exist as UI files but are not routed to.
+- Most buttons have empty handlers. The main interactions that work are the bottom navigation tabs and opening the share bottom sheet from a post's share icon.
+- Text uses the Gilroy and Shabnam fonts bundled under `assets/fonts/`, with a pink accent color (`#F35383`).
 
 ## Technologies
 
-- **Flutter / Dart**
-- **flutter_staggered_grid_view** â flexible grids
-- **dotted_border** â decorative borders
+- Flutter and Dart
+- `flutter_staggered_grid_view` for the masonry grids
+- `dotted_border` for the story ring borders
+- `cupertino_icons`
 
 ## Getting Started
 
 1. Install the [Flutter SDK](https://docs.flutter.dev/get-started/install).
-2. Clone and run:
+2. Clone the repository and run:
 
 ```bash
 git clone https://github.com/Melika2082/Test.git
@@ -35,20 +46,25 @@ flutter run
 
 ## Project Structure
 
-```
+```text
 lib/
-âââ model/
-â   âââ enums/               # Activity type enums
-âââ screens/
-â   âââ splash_screen.dart
-â   âââ login_screen.dart
-â   âââ main_screen.dart
-â   âââ home_screen.dart     # Stories + posts feed
-â   âââ activity_screen.dart
-â   âââ add_content_screen.dart
-â   âââ search_screen.dart
-â   âââ user_profile_screen.dart
-â   âââ switch_account_screen.dart
-â   âââ share_buttonsheet.dart
-âââ main.dart
+├── main.dart                  # MaterialApp, pink theme, home: MainScreen
+├── model/
+│   └── enums/
+│       └── activity_type_enums.dart
+└── screens/
+    ├── main_screen.dart       # Bottom navigation + IndexedStack
+    ├── home_screen.dart       # Stories row and posts feed
+    ├── search_screen.dart     # Search box and staggered image grid
+    ├── add_content_screen.dart
+    ├── activity_screen.dart
+    ├── user_profile_screen.dart
+    ├── shareIconButtonWidget.dart  # Share icon that opens the bottom sheet
+    ├── share_buttonsheet.dart
+    ├── switch_account_screen.dart
+    ├── login_screen.dart      # Static, not routed
+    └── splash_screen.dart     # Static, not routed
+assets/
+└── fonts/                     # Gilroy and Shabnam families
+images/                        # Sample avatars, posts, icons and logos
 ```
