@@ -6,14 +6,9 @@ An Instagram-style mobile UI concept built with Flutter. Moodinger recreates the
 
 ## Screenshots
 
-<p>
-  <img src="https://melika2082.github.io/images/moodinger/explore-0.jpg" width="200" alt="Moodinger explore screenshot 1" />
-  <img src="https://melika2082.github.io/images/moodinger/explore-1.jpg" width="200" alt="Moodinger explore screenshot 2" />
-  <img src="https://melika2082.github.io/images/moodinger/explore-2.jpg" width="200" alt="Moodinger explore screenshot 3" />
-  <img src="https://melika2082.github.io/images/moodinger/explore-3.jpg" width="200" alt="Moodinger explore screenshot 4" />
-  <img src="https://melika2082.github.io/images/moodinger/explore-4.jpg" width="200" alt="Moodinger explore screenshot 5" />
-  <img src="https://melika2082.github.io/images/moodinger/explore-5.jpg" width="200" alt="Moodinger explore screenshot 6" />
-</p>
+| Home feed | Explore | Profile | Activity |
+|---|---|---|---|
+| <img src="screenshots/home-feed.jpg" width="260" alt="Home feed" /> | <img src="screenshots/explore.jpg" width="200" alt="Explore" /> | <img src="screenshots/profile.jpg" width="200" alt="Profile" /> | <img src="screenshots/activity.jpg" width="200" alt="Activity" /> |
 
 ## Screens
 
@@ -78,4 +73,5 @@ lib/
 assets/
 └── fonts/                     # Gilroy and Shabnam families
 images/                        # Sample avatars, posts, icons and logos
+screenshots/                   # App screenshots used in this README
 ```
