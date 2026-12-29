@@ -2,7 +2,18 @@
 
 An Instagram-style mobile UI concept built with Flutter. Moodinger recreates the look and flow of a photo-sharing app as a **static UI showcase**: sample images, sample captions and custom styling, with no backend.
 
-> The GitHub repository is named `Test`, while the Flutter package inside is named `instagram`. The app title shown in the README and assets is Moodinger.
+> The Flutter package inside is named `instagram`. The app title shown in the README and assets is Moodinger.
+
+## Screenshots
+
+<p>
+  <img src="https://melika2082.github.io/images/moodinger/explore-0.jpg" width="200" alt="Moodinger explore screenshot 1" />
+  <img src="https://melika2082.github.io/images/moodinger/explore-1.jpg" width="200" alt="Moodinger explore screenshot 2" />
+  <img src="https://melika2082.github.io/images/moodinger/explore-2.jpg" width="200" alt="Moodinger explore screenshot 3" />
+  <img src="https://melika2082.github.io/images/moodinger/explore-3.jpg" width="200" alt="Moodinger explore screenshot 4" />
+  <img src="https://melika2082.github.io/images/moodinger/explore-4.jpg" width="200" alt="Moodinger explore screenshot 5" />
+  <img src="https://melika2082.github.io/images/moodinger/explore-5.jpg" width="200" alt="Moodinger explore screenshot 6" />
+</p>
 
 ## Screens
 
@@ -38,8 +49,8 @@ An Instagram-style mobile UI concept built with Flutter. Moodinger recreates the
 2. Clone the repository and run:
 
 ```bash
-git clone https://github.com/Melika2082/Test.git
-cd Test
+git clone https://github.com/Melika2082/MoodingerApp.git
+cd MoodingerApp
 flutter pub get
 flutter run
 ```
